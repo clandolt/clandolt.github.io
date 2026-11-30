@@ -6,6 +6,13 @@
 #
 # Fields: title, venue, date, slidesurl, videourl, paperurl, codeurl, posterurl
 
+- title: "The Oracle's Gambit: A Game-Theoretic Framework for Responsible AI Release"
+  venue: "ELIAS & ELLIOT Theme Development Workshop on AI for a Sustainable Society (invited talk), Politecnico di Milano"
+  date: "November 2026"
+  slidesurl: "/files/ELLIAS_ELLIOT_TDW_C_Landolt.pdf"
+  videourl:
+  paperurl: "/publication/2026-07-03-the-oracles-gambit-a-game-theoretic-framework-for-responsible-ai-release"
+
 - title: "AI-Driven Autonomy in Cyber Conflict: Offense, Defence and Agentic Systems"
   venue: "CyCon 2026 — 18th International Conference on Cyber Conflict, CCDCOE"
   date:

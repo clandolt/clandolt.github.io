@@ -27,8 +27,16 @@ Before starting my PhD, I worked as a [master's thesis research fellow at the Cy
 
 <ul class="timeline" data-timeline>
   <li class="timeline__item">
+    <span class="timeline__date">Nov 2026</span>
+    <div class="timeline__body">Gave an invited talk on <a href="/publication/2026-07-03-the-oracles-gambit-a-game-theoretic-framework-for-responsible-ai-release"><em>The Oracle's Gambit: A Game-Theoretic Framework for Responsible AI Release</em></a> at the <a href="https://elias-ai.eu/event/tdw-on-ai-for-a-sustainable-society/">ELIAS &amp; ELLIOT Theme Development Workshop on AI for a Sustainable Society</a> in Milan (<a href="/files/ELLIAS_ELLIOT_TDW_C_Landolt.pdf">slides</a>).</div>
+  </li>
+  <li class="timeline__item">
+    <span class="timeline__date">Nov 2026</span>
+    <div class="timeline__body">Teaching the module <em>Cybersecurity for AI Systems</em> as a lecturer in the <a href="https://www.ost.ch/de/weiterbildung/weiterbildungsangebot/informatik/cybersecurity-networks/cas-ai-driven-cybersecurity-and-strategic-defence">CAS AI-Driven Cybersecurity and Strategic Defence</a> at OST, covering defenses against adversarial attacks, adversary-aware ML, gradient-based evasion, and poisoning attacks.</div>
+  </li>
+  <li class="timeline__item">
     <span class="timeline__date">Aug 2026</span>
-    <div class="timeline__body">Featured in <em>MIT Technology Review</em> (German edition, issue 6/2026) in the article <em>Vergiftete Daten</em> (Data Poisoning), discussing the threat of data poisoning to AI systems and my research on agentic, self-improving cybersecurity within the EU ELLIOT project.</div>
+    <div class="timeline__body">Featured in <em>MIT Technology Review</em> (German edition, issue 6/2026) in the article <em>Vergiftete Daten</em> (Data Poisoning), discussing the threat of data poisoning to AI systems and my research on agentic, self-improving cybersecurity within the EU ELLIOT project. Also published online by <a href="https://t3n.de/news/ki-modelle-vergiften-data-poisoning-it-sicherheit-1756214/">t3n</a>.</div>
   </li>
   <li class="timeline__item">
     <span class="timeline__date">Jul 2026</span>

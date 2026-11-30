@@ -8,6 +8,7 @@ authors: 'Christoph R Landolt, Tobias Lorenz, Marta Kwiatkowska, Mario Fritz'
 venue: 'GameSec 2026 - The 17th Conference on Game Theory and AI for Security'
 paperurl: 'https://arxiv.org/pdf/2607.05442'
 arxivurl: 'https://arxiv.org/abs/2607.05442'
+blogurl: 'https://medium.com/@christoph.landolt/frontier-ai-vs-the-patching-lifecycle-0c26c591630f'
 summary: 'Models responsible AI release as a bilevel Stackelberg game, showing that defender welfare depends on the capability gap rather than the shared capability level — so for dual-use models the decisive lever is the sequencing of access, not the deploy-or-withhold threshold.'
 # slidesurl: ''   # add to show a Slides button
 # codeurl: ''     # add to show a Code button

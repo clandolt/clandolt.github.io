@@ -6,12 +6,12 @@
          {% include publication-links.html %}            (single page, uses `page`)
 
   Front-matter fields: paperurl, arxivurl, slidesurl, codeurl, posterurl,
-                       projecturl, videourl, proceedingsurl, bibtexurl
+                       projecturl, videourl, proceedingsurl, blogurl, bibtexurl
 {% endcomment %}
 
 {% assign pub = include.pub | default: page %}
 
-{% if pub.paperurl or pub.arxivurl or pub.slidesurl or pub.codeurl or pub.posterurl or pub.projecturl or pub.videourl or pub.proceedingsurl or pub.bibtexurl %}
+{% if pub.paperurl or pub.arxivurl or pub.slidesurl or pub.codeurl or pub.posterurl or pub.projecturl or pub.videourl or pub.proceedingsurl or pub.blogurl or pub.bibtexurl %}
   <div class="pub__links">
     {% if pub.paperurl %}
       <a class="pub__btn" href="{{ pub.paperurl }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
@@ -36,6 +36,9 @@
     {% endif %}
     {% if pub.projecturl %}
       <a class="pub__btn" href="{{ pub.projecturl }}"><i class="fas fa-link" aria-hidden="true"></i> Project</a>
+    {% endif %}
+    {% if pub.blogurl %}
+      <a class="pub__btn" href="{{ pub.blogurl }}"><i class="fab fa-medium" aria-hidden="true"></i> Blog</a>
     {% endif %}
     {% if pub.bibtexurl %}
       <a class="pub__btn" href="{{ pub.bibtexurl }}"><i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX</a>

@@ -16,6 +16,11 @@ author_profile: false
 {% include talk-list.html %}
 
 ## Media
+**Feature: CISPA News – "Running with the Red Queen: Using Game Theory to Improve Cybersecurity in the AI Era"** *October 2026 | Author: Eva Michely* — Interview on our GameSec 2026 paper *The Oracle's Gambit*.
+- Discussed how frontier AI labs could sequence model releases to give defenders a head start over attackers, as AI speeds up vulnerability discovery and shortens the time from disclosure to attack.
+- Covered responsible disclosure, the asymmetry between attackers and defenders, and incremental model release.
+- [Read the full article](https://cispa.de/en/oracles-gambit)
+
 **Feature: MIT Technology Review (German edition) – "Vergiftete Daten" (Data Poisoning)** *Issue 6/2026 | Author: Stefan Burkhardt* — Featured on the growing threat of data poisoning to AI systems.
 - Discussed the cat-and-mouse game between manipulation and detection, drawing on research at the **Helmholtz Center for Information Security (CISPA)** and the EU **ELLIOT** project on agentic, self-improving cybersecurity systems.
 - Highlighted the security risks of "vibe coding," the limits of agent-based safeguards, and the societal question of who decides which data AI models are trained on.

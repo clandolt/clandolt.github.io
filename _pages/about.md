@@ -28,7 +28,7 @@ Before starting my PhD, I worked as a [master's thesis research fellow at the Cy
 <ul class="timeline" data-timeline>
   <li class="timeline__item">
     <span class="timeline__date">Nov 2026</span>
-    <div class="timeline__body">Gave an invited talk on <a href="/publication/2026-07-03-the-oracles-gambit-a-game-theoretic-framework-for-responsible-ai-release"><em>The Oracle's Gambit: A Game-Theoretic Framework for Responsible AI Release</em></a> at the <a href="https://elias-ai.eu/event/tdw-on-ai-for-a-sustainable-society/">ELIAS &amp; ELLIOT Theme Development Workshop on AI for a Sustainable Society</a> in Milan (<a href="/files/ELLIAS_ELLIOT_TDW_C_Landolt.pdf">slides</a>).</div>
+    <div class="timeline__body">Gave an invited talk on <em>Managing Cybersecurity Risks in the ELLIOT Project</em> at the <a href="https://elias-ai.eu/event/tdw-on-ai-for-a-sustainable-society/">ELIAS &amp; ELLIOT Theme Development Workshop on AI for a Sustainable Society</a> in Milan (<a href="/files/ELLIAS_ELLIOT_TDW_C_Landolt.pdf">slides</a>).</div>
   </li>
   <li class="timeline__item">
     <span class="timeline__date">Nov 2026</span>
